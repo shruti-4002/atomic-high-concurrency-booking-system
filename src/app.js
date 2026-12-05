@@ -11,11 +11,7 @@ import authrouter from "./routes/auth.routes.js"
 import { authmiddleware, isAdmin } from "./middlewares/auth.middleware.js";
 import AccountSuspensionrouter from "./routes/AccountSuspension.routes.js"
 import testRateLimiterRouter from "./routes/testRateLimiter.routes.js";
-<<<<<<< HEAD
 import reviewsRouter from "./routes/reviews.routes.js";
-=======
-
->>>>>>> e2af6f3a271659f6f7f208126fd1311b0fbf5e07
 import viewRoutes from "./routes/view.routes.js";
 
 const app=express();

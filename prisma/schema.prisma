@@ -86,10 +86,6 @@ enum SeatStatus {
   BOOKED
 }
 
-<<<<<<< HEAD
-
-=======
->>>>>>> e2af6f3a271659f6f7f208126fd1311b0fbf5e07
 enum BookingStatus {
   PENDING
   CONFIRMED
